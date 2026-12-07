@@ -16,7 +16,7 @@ Aplicação web educacional e interativa para demonstrar como a **Programação 
 6. [Exemplos de Execução](#exemplos-de-execução)
 7. [Arquitetura do Projeto](#arquitetura-do-projeto)
 8. [Testes Automatizados](#testes-automatizados)
-9. [Roteiro Sugerido para Vídeo de Apresentação (até 5 minutos)](#roteiro-sugerido-para-vídeo-de-apresentação-até-5-minutos)
+9. [Vídeo de Apresentação](#vídeo-de-apresentação)
 
 ---
 
@@ -211,4 +211,8 @@ Execute `npm test` para rodar os **29 testes automatizados** com Vitest cobrindo
 ---
 
 ## Vídeo de Apresentação
+
+Assista à apresentação do projeto no YouTube: [https://youtu.be/swjAsnn3910](https://youtu.be/swjAsnn3910)
+
+[![Vídeo de Apresentação — StringMatch Visualizer](https://img.youtube.com/vi/swjAsnn3910/hqdefault.jpg)](https://youtu.be/swjAsnn3910)
 
